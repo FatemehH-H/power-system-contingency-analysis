@@ -2,7 +2,7 @@
 
 ![Power System Contingency Analysis](assets/banner.png)
 
-**Power Systems Analysis I · Sharif University of Technology · Course Project**
+**EESA · Sharif University of Technology · Course Project**
 
 ## Overview
 
